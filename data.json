@@ -1,50 +1,50 @@
 {
-  "date": "Jeudi 10 décembre 2026",
-  "updated_at": "10/12/2026 20:40",
+  "date": "Jeudi 10 decembre 2026",
+  "updated_at": "10/12/2026 20:42",
   "regime": "Baissier",
-  "summary": "Les indices actions150 subissent une correction violente, avec le S&P 500 à 7 080.59 (-4.39%) et le Nasdaq 100 à 23 433.80 (-5.41%), tandis que le CAC 40 recule plus modérément à 8 260.81 (-1.04%). Le VIX grimpe à 25.62 (+18.23%) et le rendement américain à dix ans recule à 4.92% (-1.97%), signe d’un repli vers la sécurité. L’or à 3 729.20 $ (-1.47%) et l’EUR/USD à 1.08 $ (-0.44%) confirment une séance de prudence générale, à l’exception de certaines cryptomonnaies en hausse.",
+  "summary": "Le S&P 500 a 7 075.90 points et le Nasdaq 100 a 23 429.17 points chutent, confirmant un regime baissier et un net recul de l'appetit pour le risque. Le VIX bondit a 25.46, tandis que le CAC 40 a 8 260.81 points resiste mieux et que l'or recule a 3 731.70 dollars. Les cryptomonnaies BTC, ETH et XRP progressent malgre la baisse des actions technologiques americaines, mais la prudence reste de mise sur les valeurs de croissance fortement touchees.",
   "indicators": [
     {
       "name": "S&P 500",
-      "value": "7 080.59",
-      "change": "-4.39%",
-      "impact": "forte baisse généralisée"
+      "value": "7 075.90",
+      "change": "-4.46%",
+      "impact": "Forte baisse, risk-off"
     },
     {
       "name": "Nasdaq 100",
-      "value": "23 433.80",
-      "change": "-5.41%",
-      "impact": "chute technologique sévère"
+      "value": "23 429.17",
+      "change": "-5.42%",
+      "impact": "Baisse severe technologique"
     },
     {
       "name": "CAC 40",
       "value": "8 260.81",
       "change": "-1.04%",
-      "impact": "baisse modérée relative"
+      "impact": "Baisse moderee relative"
     },
     {
       "name": "US 10Y",
       "value": "4.92%",
       "change": "-1.97%",
-      "impact": "rendement en recul"
+      "impact": "Rendement en baisse"
     },
     {
       "name": "VIX",
-      "value": "25.62",
-      "change": "+18.23%",
-      "impact": "volatilité en forte hausse"
+      "value": "25.46",
+      "change": "+17.49%",
+      "impact": "Forte hausse volatilite"
     },
     {
       "name": "EUR/USD",
       "value": "1.08 $",
-      "change": "-0.44%",
-      "impact": "léger repli face au dollar"
+      "change": "-0.45%",
+      "impact": "Legere baisse euro"
     },
     {
       "name": "Or (XAU)",
-      "value": "3 729.20 $",
-      "change": "-1.47%",
-      "impact": "baisse malgré tensions"
+      "value": "3 731.70 $",
+      "change": "-1.40%",
+      "impact": "Baisse limite or"
     }
   ],
   "portfolio": [
@@ -53,24 +53,24 @@
       "name": "S&P 500 ETF",
       "category": "ETF / Indices",
       "priority": true,
-      "price": "706.72 $",
-      "change": "-4.39%",
-      "action": "Surveiller",
-      "news": "Le SPY recule à 706.72 $ (-4.39%) dans le sillage du S&P 500 à 7 080.59 (-4.39%).",
-      "analysis": "Baisse ample et synchronisée avec le marché, sans signal de retournement confirmé à 706.72 $ (-4.39%).",
-      "levels": "Support : 690 $ | Résistance : 730 $"
+      "price": "706.45 $",
+      "change": "-4.43%",
+      "action": "Prudence",
+      "news": "SPY a 706.45 $ (-4.43%) dans le sillage du S&P 500 a 7 075.90 (-4.46%).",
+      "analysis": "La baisse de SPY est coherente avec le regime baissier et la oncee du VIX a 25.46 (+17.49%). Aucun signal de rebond confirme a ce stade.",
+      "levels": "Support : 680 $ | Resistance : 730 $"
     },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
       "category": "Actions US/EU",
       "priority": true,
-      "price": "126.44 $",
-      "change": "-16.03%",
-      "action": "Prudence",
-      "news": "Nvidia chute à 126.44 $ (-16.03%) lors de la forte correction des valeurs technologiques.",
-      "analysis": "Perte sévère de 16.03% à 126.44 $, profil de rupture technique nécessitant une stabilisation avant tout renforcement.",
-      "levels": "Support : 115 $ | Résistance : 145 $"
+      "price": "126.35 $",
+      "change": "-16.09%",
+      "action": "Alleger",
+      "news": "NVDA a 126.35 $ (-16.09%), chute majeure des semis americains.",
+      "analysis": "La violence de la baisse distingue NVDA dans un Nasdaq 100 a -5.42%. Le titre reste vulnerable tant que le support proche n'est pas defendu.",
+      "levels": "Support : 115 $ | Resistance : 140 $"
     },
     {
       "ticker": "IOS.DE",
@@ -80,105 +80,105 @@
       "price": "36.14 €",
       "change": "-0.22%",
       "action": "Conserver",
-      "news": "IONOS Group recule légèrement à 36.14 € (-0.22%) malgré la correction générale des marchés.",
-      "analysis": "Relative résistance à 36.14 € (-0.22%), comportement défensif par rapport aux indices et aux semi-conducteurs.",
-      "levels": "Support : 34.50 € | Résistance : 38 €"
+      "news": "IOS.DE a 36.14 € (-0.22%), quasi stable malgre le risque baissier europeen.",
+      "analysis": "La resilience relative d'IOS.DE contraste avec les baisses americaines. La conservation reste privilegiee en attendant un signaldirectionnel plus clair.",
+      "levels": "Support : 34 € | Resistance : 38 €"
     },
     {
       "ticker": "ONON",
       "name": "On Holding AG",
       "category": "Actions US/EU",
       "priority": true,
-      "price": "29.56 $",
-      "change": "-6.07%",
-      "action": "Surveiller",
-      "news": "On Holding recule à 29.56 $ (-6.07%) sous l’effet de l’aversion au risque.",
-      "analysis": "Baisse marquée de 6.07% à 29.56 $, titre cyclique exposé au regain de volatilité du VIX à 25.62 (+18.23%).",
-      "levels": "Support : 27.50 $ | Résistance : 32 $"
+      "price": "29.55 $",
+      "change": "-6.09%",
+      "action": "Prudence",
+      "news": "ONON a 29.55 $ (-6.09%), en baisse nette malgre un contexte europeen plus resistant.",
+      "analysis": "ONON subit une pression vendeuse superieure au marche. Le risque de poursuite baissiere domine sans catalyseur positif identifie.",
+      "levels": "Support : 27 $ | Resistance : 32 $"
     },
     {
       "ticker": "BTC",
       "name": "Bitcoin",
       "category": "Crypto",
       "priority": true,
-      "price": "47 365.18 $",
-      "change": "+2.06%",
+      "price": "47 344.99 $",
+      "change": "+2.02%",
       "action": "Conserver",
-      "news": "Le Bitcoin progresse à 47 365.18 $ (+2.06%) alors que les actions technologiques chutent fortement.",
-      "analysis": "Hausse de 2.06% à 47 365.18 $, divergence positive face au Nasdaq 100 à 23 433.80 (-5.41%) à confirmer en clôture.",
-      "levels": "Support : 45 000 $ | Résistance : 50 000 $"
+      "news": "BTC a 47 344.99 $ (+2.02%), en hausse malgre la baisse des indices actions.",
+      "analysis": "BTC montre une resilience notable face au regime baissier actions et a la volatilite du VIX. La conservation est justifiee, sans renforcement agressif.",
+      "levels": "Support : 44 000 $ | Resistance : 50 000 $"
     },
     {
       "ticker": "ETH",
       "name": "Ethereum",
       "category": "Crypto",
       "priority": true,
-      "price": "1 468.23 $",
-      "change": "+2.58%",
+      "price": "1 468.31 $",
+      "change": "+2.59%",
       "action": "Conserver",
-      "news": "L’Ethereum avance à 1 468.23 $ (+2.58%) malgré la correction des marchés actions.",
-      "analysis": "Variation positive de 2.58% à 1 468.23 $, meilleure tenue que l’ensemble des actifs à risque traditionnels.",
-      "levels": "Support : 1 380 $ | Résistance : 1 550 $"
+      "news": "ETH a 1 468.31 $ (+2.59%), progression coherente avec BTC.",
+      "analysis": "ETH surperforme le marche actions en forte baisse. Le biais reste constructif a court terme, sous reserve de tenir au-dessus du support indique.",
+      "levels": "Support : 1 380 $ | Resistance : 1 580 $"
     },
     {
       "ticker": "SOL",
       "name": "Solana",
       "category": "Crypto",
       "priority": true,
-      "price": "59.18 $",
-      "change": "-3.38%",
+      "price": "59.22 $",
+      "change": "-3.31%",
       "action": "Surveiller",
-      "news": "Solana recule à 59.18 $ (-3.38%) alors que le Bitcoin et l’Ethereum progressent.",
-      "analysis": "Baisse de 3.38% à 59.18 $, faiblesse relative qui impose prudence tant que la résistance immédiate n’est pas reprise.",
-      "levels": "Support : 55 $ | Résistance : 65 $"
+      "news": "SOL a 59.22 $ (-3.31%), en baisse alors que BTC et ETH progressent.",
+      "analysis": "SOL decroche du reste du marche crypto, signe de faiblesse relative. La surveillance prime jusqu'a stabilisation.",
+      "levels": "Support : 55 $ | Resistance : 64 $"
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
       "category": "Actions US/EU",
       "priority": false,
-      "price": "443.56 $",
-      "change": "-5.04%",
-      "action": "Surveiller",
-      "news": "Microsoft recule à 443.56 $ (-5.04%) avec le repli généralisé des grandes valeurs technologiques américaines.",
-      "analysis": "Correction de 5.04% à 443.56 $, dossier solide mais pris dans la vente du secteur face au Nasdaq 100 à 23 433.80 (-5.41%).",
-      "levels": "Support : 425 $ | Résistance : 465 $"
+      "price": "443.73 $",
+      "change": "-5.01%",
+      "action": "Prudence",
+      "news": "MSFT a 443.73 $ (-5.01%), en baisse marquee avec le Nasdaq 100.",
+      "analysis": "MSFT suit la correction technologique americaine dans un regime baissier. Aucun achat agressif avant stabilisation des indices et baisse du VIX.",
+      "levels": "Support : 420 $ | Resistance : 470 $"
     },
     {
       "ticker": "AAPL",
       "name": "Apple",
       "category": "Actions US/EU",
       "priority": false,
-      "price": "343.21 $",
-      "change": "-1.05%",
+      "price": "343.06 $",
+      "change": "-1.09%",
       "action": "Conserver",
-      "news": "Apple limite sa baisse à 343.21 $ (-1.05%) alors que le Nasdaq 100 perd 5.41%.",
-      "analysis": "Relative résilience à 343.21 $ (-1.05%), valeur défensive du secteur dans cette phase de correction.",
-      "levels": "Support : 330 $ | Résistance : 360 $"
+      "news": "AAPL a 343.06 $ (-1.09%), baisse limitee par rapport au Nasdaq 100 a -5.42%.",
+      "analysis": "AAPL fait preuve d'une resistance relative au sein des grandes capitalisations. La conservation reste appropriee en periode de stress.",
+      "levels": "Support : 325 $ | Resistance : 360 $"
     },
     {
       "ticker": "AMD",
       "name": "AMD",
       "category": "Actions US/EU",
       "priority": false,
-      "price": "413.27 $",
-      "change": "-15.73%",
-      "action": "Prudence",
-      "news": "AMD chute à 413.27 $ (-15.73%) dans la débâcle des semi-conducteurs et de l’intelligence artificielle.",
-      "analysis": "Effondrement de 15.73% à 413.27 $, tendance violemment baissière exigeant une pause et une base avant tout achat.",
-      "levels": "Support : 375 $ | Résistance : 460 $"
+      "price": "412.81 $",
+      "change": "-15.83%",
+      "action": "Alleger",
+      "news": "AMD a 412.81 $ (-15.83%), l'une des plus fortes baisses du portefeuille.",
+      "analysis": "Amplitude de la chute et exposition aux semi-conducteurs rendent AMD particulierement vulnerable. L'allege ment et la prudence s'imposent a court terme.",
+      "levels": "Support : 375 $ | Resistance : 450 $"
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom",
       "category": "Actions US/EU",
       "priority": false,
-      "price": "325.62 $",
-      "change": "-5.37%",
-      "action": "Surveiller",
-      "news": "Broadcom recule à 325.62 $ (-5.37%) entraîné par la correction des valeurs liées aux semi-conducteurs.",
-      "analysis": "Baisse de 5.37% à 325.62 $, moins sévère que Nvidia et AMD mais sans signal de stabilisation confirmé.",
-      "levels": "Support : 305 $ | Résistance : 350 $"
+      "price": "325.07 $",
+      "change": "-5.52%",
+      "action": "Prudence",
+      "news": "AVGO a 325.07 $ (-5.52%), en baisse superieure a celle du Nasdaq 100.",
+      "analysis": "AVGO est touche par la correction technologique et le regime risque baissier. Attendre une base avant tout renforcement.",
+      "levels": "Support : 305 $ | Resistance : 345 $"
     },
     {
       "ticker": "ASML.AS",
@@ -187,10 +187,10 @@
       "priority": false,
       "price": "1 185.00 €",
       "change": "-4.05%",
-      "action": "Surveiller",
-      "news": "ASML recule à 1 185.00 € (-4.05%) avec le secteur européen des semi-conducteurs.",
-      "analysis": "Correction de 4.05% à 1 185.00 €, sensibilité élevée au cycle technologique malgré la baisse plus limitée du CAC 40 à 8 260.81 (-1.04%).",
-      "levels": "Support : 1 120 € | Résistance : 1 250 €"
+      "action": "Prudence",
+      "news": "ASML.AS a 1 185.00 € (-4.05%), baisse superieure a celle du CAC 40 a -1.04%.",
+      "analysis": "ASML.AS souffre de la correction des valeurs technologiques europeennes. La prudence domine malgré la qualite du dossier a plus long terme.",
+      "levels": "Support : 1 100 € | Resistance : 1 260 €"
     },
     {
       "ticker": "MC.PA",
@@ -199,51 +199,56 @@
       "priority": false,
       "price": "386.70 €",
       "change": "-2.51%",
-      "action": "Conserver",
-      "news": "LVMH recule à 386.70 € (-2.51%) dans un marché français en baisse modérée.",
-      "analysis": "Repli maîtrisé de 2.51% à 386.70 €, en ligne avec la prudence européenne plutôt qu’avec la chute technologique américaine.",
-      "levels": "Support : 370 € | Résistance : 410 €"
+      "action": "Surveiller",
+      "news": "MC.PA a 386.70 € (-2.51%), en baisse moderee sur le marche parisien.",
+      "analysis": "MC.PA resiste mieux que les technologiques americaines mais reste sous pression. Surveillance du support avant decision.",
+      "levels": "Support : 365 € | Resistance : 410 €"
     },
     {
       "ticker": "XRP",
       "name": "Ripple",
       "category": "Crypto",
       "priority": false,
-      "price": "0.7960 $",
-      "change": "+3.36%",
-      "action": "Renforcer",
-      "news": "XRP progresse à 0.7960 $ (+3.36%) alors que la plupart des actifs à risque reculent.",
-      "analysis": "Hausse de 3.36% à 0.7960 $, force relative nette face au S&P 500 à 7 080.59 (-4.39%) et au VIX à 25.62 (+18.23%).",
-      "levels": "Support : 0.74 $ | Résistance : 0.85 $"
+      "price": "0.7965 $",
+      "change": "+3.43%",
+      "action": "Conserver",
+      "news": "XRP a 0.7965 $ (+3.43%), meilleure performance crypto fournie avec ETH.",
+      "analysis": "XRP progresse malgre le regime baissier actions et affiche une force relative. La conservation est justifiee avec vigilance sur la volatilite.",
+      "levels": "Support : 0.74 $ | Resistance : 0.85 $"
     },
     {
       "ticker": "SUI",
       "name": "Sui Network",
       "category": "Crypto",
       "priority": false,
-      "price": "0.5853 $",
-      "change": "-0.37%",
+      "price": "0.5855 $",
+      "change": "-0.34%",
       "action": "Surveiller",
-      "news": "Sui recule légèrement à 0.5853 $ (-0.37%) malgré la hausse du Bitcoin et de l’Ethereum.",
-      "analysis": "Variation de 0.37% à la baisse à 0.5853 $, stabilité relative mais absence de catalyseur haussier face aux autres cryptomonnaies en progression.",
-      "levels": "Support : 0.54 $ | Résistance : 0.63 $"
+      "news": "SUI a 0.5855 $ (-0.34%), quasi stable dans un marche crypto contraste.",
+      "analysis": "SUI limite sa baisse face a SOL, mais sans impulsion haussiere claire. La surveillance reste privilegiee.",
+      "levels": "Support : 0.55 $ | Resistance : 0.63 $"
     }
   ],
   "agenda": [
     {
       "time": "14:30",
-      "event": "Publications économiques américaines de l’après-midi",
-      "expectation": "Surveiller tout signe de détérioration susceptible d’alimenter la volatilité mesurée par le VIX à 25.62 (+18.23%)"
+      "event": "Publications macroeconomiques americaines",
+      "expectation": "Verrouiller un rebond des indices ou confirmer la pression baissiere"
     },
     {
-      "time": "16:00",
-      "event": "Estimations et discours des responsables de politique monétaire relatifs aux taux américains",
-      "expectation": "Le rendement américain à dix ans à 4.92% (-1.97%) reste le repère central pour les actions"
+      "time": "15:30",
+      "event": "Ouverture des marches americains",
+      "expectation": "Observer SPY, le Nasdaq 100 et le VIX"
+    },
+    {
+      "time": "17:30",
+      "event": "Cloture europeenne",
+      "expectation": "Evaluer la resistance du CAC 40 et d'ASML.AS"
     }
   ],
   "plan": {
-    "do": "Privilégier la patience et renforcer uniquement les dossiers ayant fait preuve de résilience, comme XRP à 0.7960 $ (+3.36%).",
-    "watch": "Surveiller la stabilisation du VIX à 25.62 (+18.23%) et la reprise ou non des semi-conducteurs après les chutes de Nvidia à 126.44 $ (-16.03%) et AMD à 413.27 $ (-15.73%).",
-    "avoid": "Éviter tout achat précipité sur les valeurs technologiques en chute libre tant qu’aucune base technique n’est confirmée."
+    "do": "Conserver les positions resilientes comme BTC, ETH, XRP, AAPL et IOS.DE, et surveiller les supports sans acheter agressivement.",
+    "watch": "VIX a 25.46 (+17.49%), evolution du S&P 500 a 7 075.90 (-4.46%) et du Nasdaq 100 a 23 429.17 (-5.42%), ainsi que NVDA et AMD.",
+    "avoid": "Eviter tout renforcement des valeurs technologiques en forte baisse comme NVDA a 126.35 $ (-16.09%) et AMD a 412.81 $ (-15.83%) tant que le regime baissier persiste."
   }
 }

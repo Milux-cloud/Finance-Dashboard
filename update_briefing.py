@@ -93,66 +93,32 @@ def collect_market_data():
     return macro_live, assets_live
 
 def build_prompt(macro_live, assets_live) -> str:
-    macro_txt = "\n".join([f"- {m['name']} : {m['value']} ({m['change']})" for m in macro_live])
-    assets_txt = "\n".join([
-        f"- {a['ticker']} ({a['name']}) [{a['category']}] : {a['price']} ({a['change']})"
-        for a in assets_live
-    ])
-    return f"""Tu es un analyste financier quantitatif et macro pour Milo.
-RÈGLES STRICTES :
-1. Rédige 100 % en FRANÇAIS (aucun mot ou phrase en anglais).
-2. Réponds UNIQUEMENT avec un objet JSON valide (aucun texte autour, pas de balises markdown).
-3. Utilise EXCLUSIVEMENT les données réelles ci-dessous sans modifier les prix ni les pourcentages.
-
-DONNÉES MACRO RÉELLES DU JOUR :
-{macro_txt}
-
-ACTIFS PORTEFEUILLE & WATCHLIST RÉELS DU JOUR :
-{assets_txt}
-
-Structure JSON attendue :
-{{
-  "date": "Date complète en français",
-  "regime": "Haussier | Neutre | Baissier",
-  "summary": "Synthèse macro et marchés en 3 phrases claires et directes en français.",
-  "macro_notes": {{
-    "S&P 500": "4 mots max",
-    "Nasdaq 100": "4 mots max",
-    "CAC 40": "4 mots max",
-    "US 10Y": "4 mots max",
-    "VIX": "4 mots max",
-    "EUR/USD": "4 mots max",
-    "Or (XAU)": "4 mots max"
-  }},
-  "assets_analysis": {{
-    "SPY": {{
-      "action": "Renforcer | Conserver | Surveiller | Alléger | Prudence",
-      "news": "Catalyseur récent en 1 phrase en français",
-      "analysis": "Lecture technique et fondamentale concise en français",
-      "levels": "Support : ... | Résistance : ..."
-    }}
-  }},
-  "agenda": [
-    {{"time": "14:30", "event": "Événement macro du jour", "expectation": "Consensus / enjeu en français"}}
-  ],
-  "plan": {{
-    "do": "Action prioritaire en français",
-    "watch": "Signal à surveiller en français",
-    "avoid": "Piège à éviter en français"
-  }}
-}}
-Remplis `assets_analysis` pour TOUS les tickers ({', '.join(a['ticker'] for a in assets_live)})."""
+    macro_txt = " | ".join([f"{m['name']}: {m['value']} ({m['change']})" for m in macro_live])
+    assets_txt = " | ".join([f"{a['ticker']}: {a['price']} ({a['change']})" for a in assets_live])
+    return (
+        "Tu es un analyste financier quantitatif et macro pour Milo. "
+        "Reponds UNIQUEMENT en JSON valide (aucun texte hors JSON, pas de markdown) et 100% en FRANCAIS. "
+        "Utilise STRICTEMENT les prix et variations fournis ci-dessous sans les modifier. "
+        f"MACRO: {macro_txt}. "
+        f"ACTIFS: {assets_txt}. "
+        'JSON attendu: {"date":"Jeudi 10 decembre 2026","regime":"Haussier | Neutre | Baissier",'
+        '"summary":"Synthese en 3 phrases en francais",'
+        '"macro_notes":{"S&P 500":"4 mots max","Nasdaq 100":"4 mots max","CAC 40":"4 mots max","US 10Y":"4 mots max","VIX":"4 mots max","EUR/USD":"4 mots max","Or (XAU)":"4 mots max"},'
+        '"assets_analysis":{"SPY":{"action":"Renforcer | Conserver | Surveiller | Alleger | Prudence","news":"Actu en francais","analysis":"Analyse en francais","levels":"Support : ... | Resistance : ..."}},'
+        '"agenda":[{"time":"14:30","event":"...","expectation":"..."}],'
+        '"plan":{"do":"...","watch":"...","avoid":"..."}} '
+        f"Remplis assets_analysis pour tous ces tickers: {', '.join(a['ticker'] for a in assets_live)}."
+    )
 
 def call_hermes(prompt: str) -> str:
     env = os.environ.copy()
     env["HOME"] = "/home/Milux"
-    clean_prompt = " ".join(prompt.split())
     res = subprocess.run(
-        [HERMES_BIN, "--reasoning", "low", "-z", clean_prompt],
+        [HERMES_BIN, "--reasoning", "low", "-z", prompt],
         capture_output=True, text=True, timeout=180, env=env, cwd=REPO_DIR,
     )
     if res.returncode != 0 or not res.stdout.strip():
-        raise RuntimeError(f"Échec hermes (rc={res.returncode})\n{res.stdout}\n{res.stderr}")
+        raise RuntimeError(f"Echec hermes (rc={res.returncode})\n{res.stdout}\n{res.stderr}")
     return res.stdout.strip()
 
 def extract_json(raw: str) -> dict:
@@ -169,8 +135,13 @@ def extract_json(raw: str) -> dict:
     return json.loads(txt)
 
 def main():
-    print("1/3 Récupération des cours en direct...")
+    print("1/3 Recuperation des cours en direct...")
     macro_live, assets_live = collect_market_data()
+    for m in macro_live[:4]:
+        print("  Macro:", m["name"], "->", m["value"], m["change"])
+    for a in assets_live[:7]:
+        print("  Actif:", a["ticker"], "->", a["price"], a["change"])
+
     print("2/3 Analyse qualitative via Hermes...")
     raw = call_hermes(build_prompt(macro_live, assets_live))
     ai = extract_json(raw)
@@ -198,8 +169,8 @@ def main():
             "price": a["price"],
             "change": a["change"],
             "action": info.get("action", "Surveiller"),
-            "news": info.get("news", "Suivi de séance en cours."),
-            "analysis": info.get("analysis", "Consolidation technique à surveiller."),
+            "news": info.get("news", "Suivi de seance en cours."),
+            "analysis": info.get("analysis", "Consolidation technique a surveiller."),
             "levels": info.get("levels", ""),
         })
 
@@ -222,7 +193,7 @@ def main():
     msg = f"Briefing live {datetime.now().strftime('%Y-%m-%d %H:%M')}"
     subprocess.run(["git", "commit", "-m", msg], cwd=REPO_DIR, check=False)
     subprocess.run(["git", "push", "origin", "main"], cwd=REPO_DIR, check=True)
-    print("OK - Dashboard mis à jour avec les cours réels.")
+    print("OK - Dashboard mis a jour avec les cours reels.")
 
 if __name__ == "__main__":
     main()
