@@ -1,0 +1,31 @@
+{
+  "date": "Initialisation du Dashboard",
+  "updated_at": "Prêt pour le premier briefing",
+  "regime": "Neutre",
+  "summary": "Tableau de bord connecté avec succès. Dès la première exécution de l'agent Hermes, les indicateurs macro, l'analyse du portefeuille et le plan d'action s'afficheront ici automatiquement.",
+  "indicators": [
+    { "name": "CAC 40", "value": "—", "change": "0.0%", "impact": "En attente de sync" },
+    { "name": "S&P 500", "value": "—", "change": "0.0%", "impact": "En attente de sync" },
+    { "name": "US 10Y", "value": "—", "change": "0.0%", "impact": "Taux souverains" },
+    { "name": "VIX", "value": "—", "change": "0.0%", "impact": "Volatilité" }
+  ],
+  "portfolio": [
+    {
+      "ticker": "PORTFOLIO",
+      "name": "Actifs de Patrick",
+      "price": "—",
+      "change": "",
+      "action": "En attente",
+      "news": "Les actifs sélectionnés apparaîtront ici sous forme de cartes individuelles.",
+      "analysis": "Configurez la liste des valeurs souhaitées pour lancer le suivi."
+    }
+  ],
+  "agenda": [
+    { "time": "08:30", "event": "Briefing automatique Hermes", "expectation": "Mise à jour quotidienne" }
+  ],
+  "plan": {
+    "do": "Connecter le dépôt GitHub Pages pour rendre le site accessible en ligne.",
+    "watch": "Lancement automatique à l'heure programmée.",
+    "avoid": "Aucune action manuelle requise une fois le push configuré."
+  }
+}
