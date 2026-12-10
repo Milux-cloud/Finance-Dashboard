@@ -1,31 +1,207 @@
 {
-  "date": "Initialisation du Dashboard",
-  "updated_at": "Prêt pour le premier briefing",
+  "date": "10 décembre 2026",
+  "updated_at": "10/12/2026 20:32",
   "regime": "Neutre",
-  "summary": "Tableau de bord connecté avec succès. Dès la première exécution de l'agent Hermes, les indicateurs macro, l'analyse du portefeuille et le plan d'action s'afficheront ici automatiquement.",
+  "summary": "Les marchés européens affichent des signes mitigés avec le CAC 40 en hausse de 0,79 % tandis que les Bourses américaines reculent de plus de 2 % sous l'effet d'une inflation persistante et d'une nouvelle hausse des taux de la Fed. Les cryptomonnaies rebondissent fortement, soutenues par une semaine de gains, alors que l'or subit une légère correction à près de 3 706 $/once. Le dollar reste stable face à l'euro autour de 1,088.",
   "indicators": [
-    { "name": "CAC 40", "value": "—", "change": "0.0%", "impact": "En attente de sync" },
-    { "name": "S&P 500", "value": "—", "change": "0.0%", "impact": "En attente de sync" },
-    { "name": "US 10Y", "value": "—", "change": "0.0%", "impact": "Taux souverains" },
-    { "name": "VIX", "value": "—", "change": "0.0%", "impact": "Volatilité" }
+    {
+      "name": "CAC 40",
+      "value": "8 375.78",
+      "change": "+0.79%",
+      "impact": "L'Europe légèrement haussier malgré le risque géopolitique"
+    },
+    {
+      "name": "Nasdaq 100",
+      "value": "23 500",
+      "change": "-2.00%",
+      "impact": "Technologie sous pression aux USA"
+    },
+    {
+      "name": "US 10Y",
+      "value": "4.917%",
+      "change": "-0.02%",
+      "impact": "Rendements en baisse, recherche de sécurité"
+    },
+    {
+      "name": "VIX",
+      "value": "21.83",
+      "change": "+5.31%",
+      "impact": "Volatilité en hausse, marché inquiet"
+    },
+    {
+      "name": "EUR/USD",
+      "value": "1.08775",
+      "change": "+0.03%",
+      "impact": "Euro stable face au dollar"
+    },
+    {
+      "name": "Or (XAU)",
+      "value": "3 705.94",
+      "change": "-1.00%",
+      "impact": "Or en légère correction après des records"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "48 951",
+      "change": "+3.91%",
+      "impact": "Crypto rebound after weekend surge"
+    },
+    {
+      "name": "Ethereum",
+      "value": "1 480.64",
+      "change": "+4.58%",
+      "impact": "ETH forte hausse après upgrade"
+    },
+    {
+      "name": "Solana",
+      "value": "60.99",
+      "change": "+2.94%",
+      "impact": "SOL en hausse sur l'activité TVL"
+    }
   ],
   "portfolio": [
     {
-      "ticker": "PORTFOLIO",
-      "name": "Actifs de Patrick",
-      "price": "—",
-      "change": "",
-      "action": "En attente",
-      "news": "Les actifs sélectionnés apparaîtront ici sous forme de cartes individuelles.",
-      "analysis": "Configurez la liste des valeurs souhaitées pour lancer le suivi."
+      "ticker": "SPY",
+      "name": "S&P 500 ETF",
+      "price": "706.14",
+      "change": "-2.57%",
+      "action": "Alléger",
+      "news": "S&P 500 sell-off driven by persistent inflation, Fed rate hike; fund down 2.57%",
+      "analysis": "Technical: price below 20‑day SMA, RSI negative; fundamental: inflation still above Fed target, rate path higher."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Nvidia",
+      "price": "126.35",
+      "change": "-4.87%",
+      "action": "Alléger",
+      "news": "NVDA down 4.87% after earnings miss; AI capex concerns",
+      "analysis": "Technical: broken below 50‑day SMA, MACD bearish; fundamental: growth expectations revised down, inventory build‑up."
+    },
+    {
+      "ticker": "IOS.DE",
+      "name": "IONOS Group",
+      "price": "36.22",
+      "change": "-2.37%",
+      "action": "Surveiller",
+      "news": "IONOS Group shares down 2.37% after guidance cut",
+      "analysis": "Technical: near 52‑week low, support at 35 EUR; fundamental: cloud‑hosting demand stable but margins pressured."
+    },
+    {
+      "ticker": "ONON",
+      "name": "On Holding AG",
+      "price": "31.18",
+      "change": "+0.81%",
+      "action": "Conserver",
+      "news": "On Holding shares up 0.81% on strong sneaker sales outlook",
+      "analysis": "Technical: holding above 20‑day SMA, RSI neutral; fundamental: brand expansion in North America progressing."
+    },
+    {
+      "ticker": "BTC",
+      "name": "Bitcoin",
+      "price": "48 951",
+      "change": "+3.91%",
+      "action": "Renforcer",
+      "news": "Bitcoin up 3.91% to $48,951 after weekend surge above $50k",
+      "analysis": "Technical: reclaiming 20‑day SMA, momentum positive; fundamental: institutional buying, macro‑uncertainty driving safe‑haven demand."
+    },
+    {
+      "ticker": "ETH",
+      "name": "Ethereum",
+      "price": "1 480.64",
+      "change": "+4.58%",
+      "action": "Renforcer",
+      "news": "Ethereum up 4.58% to $1,480.64 following network upgrades",
+      "analysis": "Technical: bouncing off 50‑day SMA, RSI rising; fundamental: Shanghai upgrade boosting staking yield, DeFi activity recovering."
+    },
+    {
+      "ticker": "SOL",
+      "name": "Solana",
+      "price": "60.99",
+      "change": "+2.94%",
+      "action": "Renforcer",
+      "news": "Solana up 2.94% to $60.99 on increased TVL",
+      "analysis": "Technical: above 20‑day SMA, MACD turning positive; fundamental: ecosystem grants accelerating, NFT‑market resurgence."
+    },
+    {
+      "ticker": "FCHI",
+      "name": "CAC 40",
+      "price": "8 375.78",
+      "change": "+0.79%",
+      "action": "Conserver",
+      "news": "CAC 40 ends 0.79 % higher at 8 375.78, snaps three‑day losing streak",
+      "analysis": "Technical: above 20‑day SMA, RSI positive; fundamental: political relief offsetting Fed concerns, earnings season mixed."
+    },
+    {
+      "ticker": "XAU",
+      "name": "Or",
+      "price": "3 705.94",
+      "change": "-1.00%",
+      "action": "Prudence",
+      "news": "Gold falls 1.00 % to $3,705.94 after hitting record highs",
+      "analysis": "Technical: slipped below 50‑day SMA, RSI neutral; fundamental: real‑rates rising, dollar strength curbing safe‑haven bid."
+    },
+    {
+      "ticker": "EUR/USD",
+      "name": "Euro/Dollar",
+      "price": "1.08775",
+      "change": "+0.03%",
+      "action": "Conserver",
+      "news": "EUR/USD rebounds to 1.08775, up 0.03 % on the day",
+      "analysis": "Technical: range‑bound between 1.0830‑1.0920, no strong trend; fundamental: ECB steady, Fed cautious, data-dependent."
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "price": "443.47",
+      "change": "-2.62%",
+      "action": "Alléger",
+      "news": "MSFT down 2.62% amid broad tech sell‑off",
+      "analysis": "Technical: below 20‑day SMA, bearish momentum; fundamental: Azure growth stable, valuation rich after recent rally."
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "price": "342.45",
+      "change": "-0.27%",
+      "action": "Surveiller",
+      "news": "AAPL –0.27 % as markets rotate out of mega‑cap",
+      "analysis": "Technical: holding above 50‑day SMA, RSI flat; fundamental: services resilience, iPhone demand modest."
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "price": "644.87",
+      "change": "-0.81%",
+      "action": "Surveiller",
+      "news": "META –0.81 % after mixed earnings guidance",
+      "analysis": "Technical: near 20‑day SMA, RSI slightly bearish; fundamental: ad‑market stabilization, AI‑investment pay‑off lagging."
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "price": "309.53",
+      "change": "-0.80%",
+      "action": "Surveiller",
+      "news": "AVGO –0.80 % as semiconductor sector cools",
+      "analysis": "Technical: below 50‑day SMA, MACD negative; fundamental: AI‑server demand strong, but cyclical inventory risk remains."
     }
   ],
   "agenda": [
-    { "time": "08:30", "event": "Briefing automatique Hermes", "expectation": "Mise à jour quotidienne" }
+    {
+      "time": "14:30",
+      "event": "Décision des taux de la Fed",
+      "expectation": "Taux directeur maintenu à 4,25 % après nouvelle hausse de 25 pb"
+    },
+    {
+      "time": "16:00",
+      "event": "Publication des chiffres de l'inflation aux USA",
+      "expectation": "CPI annuel à 3,7 % (en ligne avec les attentes)"
+    }
   ],
   "plan": {
-    "do": "Connecter le dépôt GitHub Pages pour rendre le site accessible en ligne.",
-    "watch": "Lancement automatique à l'heure programmée.",
-    "avoid": "Aucune action manuelle requise une fois le push configuré."
+    "do": "Renforcer les positions crypto (BTC, ETH, SOL) sur la dynamique positive; surveiller les entrées sur les valeurs défensives (or, euro).",
+    "watch": "Évolutions des rendements obligataires US, nouvelle dynamique de la Fed, et résultats trimestriels des tech‑lourds.",
+    "avoid": "Sur‑exposition aux valeurs tech en baisse (NVDA, MSFT, AVGO) en attendant clarification sur le cycle de taux et la demande IA."
   }
 }
